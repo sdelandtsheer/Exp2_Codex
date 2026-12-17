@@ -1,0 +1,12 @@
+number	authors	title	journal	year	volume	pages	doi
+1	Chuong EB, Rumi MAK, Soares MJ et al.	Endogenous retroviruses function as species-specific enhancer elements in the placenta	Nature Genetics	2013	45	325-329	10.1038/ng.2553
+2	Sun M, Wolf G, Wang Y et al.	Endogenous Retroviruses Drive Lineage-Specific Regulatory Evolution across Primate and Rodent Placentae	Molecular Biology and Evolution	2021	38	4992-5004	10.1093/molbev/msab223
+3	Frost JM, Amante SM, Okae H et al.	Regulation of human trophoblast gene expression by endogenous retroviruses	Nature Structural &amp; Molecular Biology	2023	30	527-538	10.1038/s41594-023-00960-6
+4	Du AY, Chobirko JD, Zhuo X et al.	Regulatory transposable elements in the encyclopedia of DNA elements	Nature Communications	2024	15	7594	10.1038/s41467-024-51921-6
+5	Todd CD, Deniz Ö, Taylor D et al.	Functional evaluation of transposable elements as enhancers in mouse embryonic and trophoblast stem cells	eLife	2019	8	e44344	10.7554/eLife.44344
+6	Meers MP, Tenenbaum D, Henikoff S	Peak calling by Sparse Enrichment Analysis for CUT&RUN chromatin profiling	Epigenetics &amp; Chromatin	2019	12	42	10.1186/s13072-019-0287-4
+7	Karimzadeh M, Ernst C, Kundaje A et al.	Umap and Bismap: quantifying genome and methylome mappability	Nucleic Acids Research	2018			10.1093/nar/gky677
+8	Amemiya HM, Kundaje A, Boyle AP	The ENCODE Blacklist: Identification of Problematic Regions of the Genome	Scientific Reports	2019	9	9354	10.1038/s41598-019-45839-z
+9	Varberg KM, Dominguez EM, Koseva B et al.	Extravillous trophoblast cell lineage development is associated with active remodeling of the chromatin landscape	Nature Communications	2023	14	4826	10.1038/s41467-023-40424-5
+10	Frankish A, Diekhans M, Jungreis I et al.	GENCODE 2021	Nucleic Acids Research	2020	49	D916-D923	10.1093/nar/gkaa1087
+11	Kim M, Adu-Gyamfi EA, Kim J et al.	Super-enhancer-associated transcription factors collaboratively regulate trophoblast-active gene expression programs in human trophoblast stem cells	Nucleic Acids Research	2023	51	3806-3819	10.1093/nar/gkad215

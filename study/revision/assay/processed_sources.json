@@ -1,0 +1,63 @@
+[
+  {
+    "species": "m",
+    "mark": "H3K27ac",
+    "file": "mH3K27ac.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9458nnn/GSM9458912/suppl/GSM9458912_H3K27ac_bTSCs.bed.gz",
+    "accessed_utc": "2026-12-17T07:53:28.548889+00:00",
+    "sha256": "5aa95a811d1a2a872328080c761f8cd3b5bbcd233bbd3953f834e24bb115e26d",
+    "size": 111703
+  },
+  {
+    "species": "m",
+    "mark": "H3K4me1",
+    "file": "mH3K4me1.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9458nnn/GSM9458913/suppl/GSM9458913_H3K4me1_bTSCs.bed.gz",
+    "accessed_utc": "2026-12-17T07:53:29.335350+00:00",
+    "sha256": "b176a4d745024122cdcd578a0a9ea9ddf083d4d58b266b588ac3e9ce4234e29a",
+    "size": 294259
+  },
+  {
+    "species": "m",
+    "mark": "H3K4me3",
+    "file": "mH3K4me3.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9458nnn/GSM9458914/suppl/GSM9458914_H3K4me3_bTSCs.bed.gz",
+    "accessed_utc": "2026-12-17T07:53:30.353871+00:00",
+    "sha256": "a205eb2a3fa88da25f4de7f3a46b15bd4c1a5a4c42422636f76458b4280b16ee",
+    "size": 133499
+  },
+  {
+    "species": "h",
+    "mark": "H3K27ac",
+    "file": "hH3K27ac.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212265/suppl/GSE212265_H3K27ac_TSC_comb.peak.txt.gz",
+    "accessed_utc": "2026-12-17T07:53:31.813261+00:00",
+    "sha256": "9059c7746506ae7e6ab24df420cafaee371b010785d39c1632fa1a2eecb45d6f",
+    "size": 1108018
+  },
+  {
+    "species": "h",
+    "mark": "H3K4me1",
+    "file": "hH3K4me1.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212265/suppl/GSE212265_TSC_H3K4me1_comb.final.peak.txt.gz",
+    "accessed_utc": "2026-12-17T07:53:33.151164+00:00",
+    "sha256": "95dd30474209030d5861119668f6c57ac628ee30688b8b6fe4789ba44b4f0109",
+    "size": 2657627
+  },
+  {
+    "species": "h",
+    "mark": "H3K4me3",
+    "file": "hH3K4me3.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212265/suppl/GSE212265_H3K4me3_TSC.peak.txt.gz",
+    "accessed_utc": "2026-12-17T07:53:34.609629+00:00",
+    "sha256": "b7ff6a10bf08463f44df3ecc9b305e18c99f9c56cad86a2fde8491573fb8b63b",
+    "size": 990542
+  },
+  {
+    "file": "GSM9458915.txt",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9458915&targ=self&form=text&view=full",
+    "accessed_utc": "2026-12-17T07:53:35.158385+00:00",
+    "sha256": "857c7fc094722a5bb37ba927bb36eec3ebf1992132fb49563a932f629581f5aa",
+    "size": 5545
+  }
+]
