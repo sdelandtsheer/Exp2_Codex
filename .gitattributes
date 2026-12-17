@@ -1,0 +1,6 @@
+# Preserve frozen input hashes across platforms, including mixed line endings.
+* text=auto eol=lf
+study/** -text
+*.pdf binary
+*.docx binary
+*.zip binary

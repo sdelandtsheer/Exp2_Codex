@@ -1,0 +1,36 @@
+# Local development
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+~$*
+.env
+.env.*
+!.env.example
+
+# Private inputs, author copies, and intermediate runs from the working machine
+/Exp_2/
+/FreshStudy/
+/literature/
+/provenance/
+
+# A complete public replay writes to these directories
+/study/.venv/
+/study/audit/
+/study/cache/
+/study/branches/
+/study/covariates/
+/study/final/
+/study/history/
+/study/matched/
+/study/replicate/
+/study/runs/
+/study/offline_failure/
+/study/new_review/records/
+/study/revision/submission/
+/study/revision/cross/
+/study/revision/partition/
+/study/revision/assay/*.gz
+/study/revision/**/*.npz
+/study/revision/**/*.tsv.gz
