@@ -1,0 +1,52 @@
+﻿## Discussion
+The same genes in human and mouse trophoblast stem cells carried nearby marked ERVs more frequently than the discovery model predicted. The absolute excess amounted to about four gene pairs per thousand. The stronger claim that the same genes preferentially mark ERV positions in both species rests on far fewer informative observations.
+The four-state partition clarifies why. A human gene marking only an ERV and a mouse gene marking both site types contribute to the ERV overlap but not the control overlap. Such pairs can increase the apparent ERV advantage even though the mouse gene makes no local distinction. With the broad endpoint, most of the point estimate came from terms of this kind. Localization changed which terms contributed, but also discarded much of the information. Reporting the paired difference alongside its components makes the spatial interpretation explicit.
+### A nearby control can share the biology of interest
+At a separation of 2–5 kb, both sites can fall under the same histone peak. A nearby nonrepeat position could share a domain activated by an ERV, or a domain established by another regulatory element could mark both sites. The design cannot distinguish those processes. The fraction sharing peaks pertains to jointly marked matches. It does not imply that 99% of all matches are indistinguishable. Likewise, the localized maximum is an assay feature, not a validated enhancer center.
+Composition and spatial support matter even with many genes. Rematching substantially improved measured GC balance. Keeping the same fragments removed much of the apparent shift between matching procedures in the discovery panel, whereas the substituted human panel remained sensitive to placement. Farther controls more often escaped shared peaks, but their position across the promoter makes them a different biological comparison. A distance series within a larger permissible window would answer another question and would require a separately defined population.
+### What the alternative comparisons tell us
+The chromosomal rotation test and the paired bootstrap answer different questions. Few rotations produced a difference as far from the rotation mean as the observed one (two-sided P = 0.0206, Additional file 1). Shifting mouse outcomes disrupts cross-species agreement in both types of position. If conserved regional activity couples the outcomes, that rotation also removes part of the process that makes their difference variable. Resampling linked gene pairs preserves the observed agreement. The paired interval includes zero, and our simulations show why neither procedure can identify an ERV-specific mechanism from unequal marking rates alone.
+A change of scale matters for the same reason. With fewer positive calls, the possible number of joint positives shrinks even if the relative association stays similar. Sampling fewer positive mouse genes from the discovery set reproduced the order of magnitude of the B6 excess. The change in peak widths and the gains of new calls suggest that a simple random loss model cannot describe all of the differences. A harmonized analysis of independent lines would help distinguish technical sensitivity from variation between cell lines.
+### Relationships to prior evidence
+The source comparison established the existence of particular neighborhoods [3]. It did not estimate the population contrast tested here. A comparable count under simple independence does not invalidate experimentally supported examples. Conversely, evidence for specific regulatory elements at individual loci [5–7] does not imply that ERVs as a class are repeatedly preferred near orthologous genes. Gene proximity, regulatory causality, insertion history and timing of recruitment require separate evidence.
+### Limitations
+Cultured trophoblast stem cells represent a single species contrast. Resampling linked genes addresses uncertainty within these genomes and cannot substitute for biological replication. The different mouse line changes peak detection along with cell material. Human substitutions retain CT27. Processed data preclude a uniform peak-calling pipeline and a replicate-level consensus. Mapping young repeats with short reads remains difficult. A 100-mer coverage track cannot reproduce every library’s read length, alignment and filtering. Residual domain structure, expression and gene density may confound the association.
+The regional model assumes exchangeability within coarse categories. Local nonrepeat activity may partly encode the comparator, whereas removing it leaves more regional heterogeneity. Neither adjustment identifies a causal effect. Correlated simulations illustrate specific failure modes and cannot guarantee calibration under every real dependence pattern. The analyses were developed in stages on overlapping data. In particular, the human-only interval is one of several correlated exploratory comparisons.
+The alignment criteria discard many loci, especially across distant species. A missing projection is uninformative about ancestral absence. Even reliable dating of a fragment would not date acquisition of its regulatory function. The nearest coding gene may also differ from the actual target.
+## Conclusions
+ERV-associated chromatin recurs near human and mouse orthologs in the discovery data. Broad peaks often mark the same local region as nearby controls. Separating gene-level recurrence from two-sided positional preference exposes how little of the comparison can distinguish ERVs in both species. The data support a regional association and leave ERV specificity and independent evolutionary recruitment unresolved.
+## List of abbreviations
+B6, C57BL/6 mouse line. ChIP-seq, chromatin immunoprecipitation sequencing. CUT&Tag, cleavage under targets and tagmentation. ERV, endogenous retrovirus. GC, guanine and cytosine. OR, odds ratio. SEACR, Sparse Enrichment Analysis for CUT&RUN. TSS, transcription start site.
+## Declarations
+### Ethics approval and consent to participate
+This secondary analysis used public processed genomic annotations and cell-line data. It involved no new recruitment, tissue collection, animal procedures or linkage to identifiable individuals. No new ethics approval or waiver is claimed. Any institutional determination applicable to this secondary use remains to be confirmed by the authors.
+### Consent for publication
+Not applicable. The article contains no identifiable individual data.
+### Availability of data and materials
+The datasets supporting the conclusions of this article are included in the article and its additional files. Public source records are identified in the references. Additional files 2 and 3 include the gene-level data, source manifest and analysis programs. The original processed peak files, reference assemblies and comparative alignments are available from the cited providers under their respective terms.
+### Competing interests
+Declarations from all authors remain to be confirmed.
+### Funding
+Funding sources and any role of the funders remain to be confirmed.
+### Authors’ contributions
+The author list, individual contributions, accountability and final approval remain to be confirmed.
+### Acknowledgements
+We acknowledge the researchers and data providers who made the source genomic annotations, chromatin profiles and supplementary tables publicly available.
+## References
+%references
+## Figure legends
+! Fig. 1. Gene eligibility and regional recurrence across analysis definitions
+The upper panel counts ortholog pairs after successive filters. The lower panel reports observed and expected joint positives and conditional odds ratios with 95% equal-tail limits on a logarithmic scale. The reference line marks independence. The disjoint analysis retains neighborhoods that do not overlap in either genome. The two acetylation rows use a common callable frame.
+! Fig. 2. Partition of the excess difference between ERVs and controls
+Rows and columns distinguish neither position marked, controls alone, ERVs alone and both marked. Each cell reports observed and expected gene pairs. The two-sided term compares exclusive ERV agreement with exclusive control agreement. The one-sided terms denote a distinction in one species with both sites marked in the other. The full denominator is 9176. Bars show 95% intervals from 10000 component draws. The three broad components add to the total before rounding. The localized and shared-peak diagnostics use unchanged opportunities.
+! Fig. 3. Sensitivity to measurement panel and near-control selection
+Each row corresponds to a combination of human and mouse three-mark peak sets. The top panel displays the excess difference per 1000 pairs under the original procedure (9176 pairs) and rematching (9010 pairs). The lower panel gives the paired rematched-minus-original change at exactly the same fragments in 8786 pairs. Horizontal lines show pointwise 95% intervals using 10000 draws based on regional components. Unlike Table 1, interval estimates retain links through genes outside each matched cohort. The two samples in the upper panel have different eligibility. Only the lower panel fixes both fragments and genes across procedures.
+! Fig. 4. Evolutionary evidence available at eligible fragments
+The upper row gives gene-pair counts from the sister-genome screen. Classified pairs have at least one aligned midpoint or short-gap candidate in each species. The lower panel shows how many fragments meet reciprocal flank mapping criteria, before annotation and assembly-gap checks. The unfilled proportions indicate mapping failure or ambiguity. A returned flank alone does not establish insertion polarity.
+## Additional files
+! Additional file 1. Technical supplement (Additional_file_1.pdf)
+Reconstruction, annotation refits, matched comparisons, simulations, alternative profiles, evolutionary checks and computational details.
+! Additional file 2. Numerical source tables (Additional_file_2.zip)
+Comma-separated tables of opportunities, matched outcomes, estimates, attrition, balance, simulations and source identifiers. A file index explains the units.
+! Additional file 3. Reproducible analysis programs (Additional_file_3.zip)
+Python scripts, frozen parameters, checksums, environment and workflow instructions. The original large inputs remain with their public providers.
