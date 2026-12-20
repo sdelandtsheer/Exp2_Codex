@@ -12,6 +12,12 @@ Of 9678 eligible ortholog pairs, 254 carried marked ERVs in both species against
 
 Among 9176 pairs with nearby controls, ERVs had 1.72 more joint positives per 1000 pairs above expectation than controls (95% paired bootstrap interval −0.11 to 3.56). Only 20 pairs distinguished the two site types in both species. These data support recurrence of marked neighborhoods. ERV preference and independent evolutionary recruitment remain unresolved.
 
+## Five-page edition
+
+[Read the concise paper](concise/Trophoblast_Chromatin.pdf) · [Markdown](concise/Manuscript.md) · [Figures](concise/figures/) · [Article sources and technical supplement](concise/Article_source.zip)
+
+The 19 December 2026 edition presents the original paired analysis and a breakdown of control activity by distance. The longer *Mobile DNA* manuscript above includes additional rematching, calibration and alternative chromatin profiles. The two editions use the same underlying study.
+
 ## Repository guide
 
 | Path | Contents |
